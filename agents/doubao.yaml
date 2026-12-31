@@ -1,0 +1,7 @@
+interface:
+  display_name: "复习资料编写"
+  short_description: "讲义讲透＋做题本纯题，含按章答案与详解"
+  default_prompt: "使用 $course-review-material 帮我编写这学期的复习讲义与做题本"
+
+policy:
+  allow_implicit_invocation: true
